@@ -1,0 +1,998 @@
+<style>
+/* Reset y estilos base */
+.enisa-landing * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.enisa-landing {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0a0e1a;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.enisa-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.enisa-hero {
+    background: linear-gradient(135deg, #0a0e1a 0%, #1a2436 25%, #0f1829 50%, #1a2436 75%, #0a0e1a 100%);
+    padding: 120px 0 100px;
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.enisa-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at center top, rgba(59, 130, 246, 0.15) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.enisa-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.enisa-tag {
+    color: #ffffff;
+    background-color: #3b82f6;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.enisa-hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.enisa-hero-description {
+    font-size: 1.2rem;
+    color: #a8b2d1;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.enisa-cta-buttons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.enisa-btn {
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.enisa-btn-primary {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.enisa-btn-primary:hover {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.enisa-btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #374151;
+}
+
+.enisa-btn-secondary:hover {
+    border-color: #3b82f6;
+    background: rgba(59, 130, 246, 0.1);
+    transform: translateY(-2px);
+}
+
+.enisa-stats {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.enisa-stat {
+    text-align: center;
+    min-width: 120px;
+}
+
+.enisa-stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #3b82f6;
+    display: block;
+}
+
+.enisa-stat-label {
+    font-size: 0.9rem;
+    color: #a8b2d1;
+    margin-top: 8px;
+}
+
+.enisa-hero-image-container {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    padding: 3px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb, #60a5fa);
+    border-radius: 24px;
+    margin: 0 auto;
+}
+
+.enisa-hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 21px;
+    display: block;
+}
+
+/* Sections */
+.enisa-section {
+    background-color: #0a0e1a;
+    padding: 100px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.enisa-section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.enisa-section-tag {
+    color: #3b82f6;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.enisa-section-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.enisa-section-description {
+    color: #a8b2d1;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Startup Grid */
+.enisa-startup-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.enisa-startup-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.enisa-startup-card:hover {
+    transform: translateY(-8px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+}
+
+/* ENISA Lines Grid */
+.enisa-lines-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.enisa-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 650px;
+}
+
+.enisa-card:hover {
+    transform: translateY(-8px);
+    border-color: #3b82f6;
+    box-shadow: 0 15px 40px rgba(59, 130, 246, 0.2);
+}
+
+.enisa-card h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.enisa-card-subtitle {
+    color: #a8b2d1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    min-height: 50px;
+}
+
+.enisa-conditions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: rgba(59, 130, 246, 0.05);
+    border-radius: 12px;
+}
+
+.enisa-condition-item {
+    text-align: center;
+}
+
+.enisa-condition-label {
+    font-size: 0.8rem;
+    color: #a8b2d1;
+    margin-bottom: 5px;
+}
+
+.enisa-condition-value {
+    font-size: 1.1rem;
+    color: #3b82f6;
+    font-weight: 600;
+}
+
+.enisa-card-cta {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.enisa-card-cta:hover {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    transform: translateY(-2px);
+}
+
+/* Process Grid */
+.enisa-process-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.enisa-process-card {
+    text-align: center;
+}
+
+.enisa-process-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* Webinar Section */
+.enisa-webinar-section {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+    padding: 80px 0;
+}
+
+.enisa-video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+.enisa-video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 20px;
+}
+
+/* FAQ */
+.enisa-faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.enisa-faq-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.enisa-faq-question {
+    padding: 25px 30px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    text-align: left;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.enisa-faq-answer {
+    padding: 0 30px 25px;
+    color: #a8b2d1;
+    line-height: 1.6;
+    display: none;
+}
+
+.enisa-faq-answer.active {
+    display: block;
+}
+
+/* TABLET: 769px - 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .enisa-hero-content {
+        gap: 50px;
+    }
+    
+    .enisa-hero-title {
+        font-size: 2.8rem;
+    }
+    
+    .enisa-startup-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .enisa-lines-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .enisa-process-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE: max-width 768px */
+@media (max-width: 768px) {
+    .enisa-container {
+        padding: 0 15px;
+    }
+    
+    .enisa-hero {
+        padding: 60px 0 40px;
+        min-height: auto;
+    }
+    
+    .enisa-hero-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .enisa-hero-title {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+    
+    .enisa-hero-description {
+        font-size: 1rem;
+    }
+    
+    .enisa-cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .enisa-btn {
+        width: 100%;
+        padding: 14px 24px;
+    }
+    
+    .enisa-stats {
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .enisa-stat {
+        min-width: 90px;
+    }
+    
+    .enisa-stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .enisa-stat-label {
+        font-size: 0.75rem;
+    }
+    
+    .enisa-hero-right {
+        order: -1;
+    }
+    
+    .enisa-section {
+        padding: 50px 0;
+    }
+    
+    .enisa-section-title {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+    
+    .enisa-section-description {
+        font-size: 0.95rem;
+    }
+    
+    .enisa-startup-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .enisa-lines-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .enisa-card {
+        min-height: auto;
+        padding: 20px;
+    }
+    
+    .enisa-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .enisa-card-subtitle {
+        min-height: auto;
+        font-size: 0.9rem;
+    }
+    
+    .enisa-conditions {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .enisa-condition-label {
+        font-size: 0.75rem;
+    }
+    
+    .enisa-condition-value {
+        font-size: 0.95rem;
+    }
+    
+    .enisa-process-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .enisa-faq-question {
+        font-size: 0.95rem;
+        padding: 18px 20px;
+    }
+    
+    .enisa-faq-answer {
+        font-size: 0.9rem;
+        padding: 0 20px 18px;
+    }
+}
+
+/* MOBILE PEQUEÑO: max-width 480px */
+@media (max-width: 480px) {
+    .enisa-hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .enisa-startup-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .enisa-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .enisa-conditions {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<div class="enisa-landing">
+    <!-- Hero Section -->
+    <section class="enisa-hero">
+        <div class="enisa-container">
+            <div class="enisa-hero-content">
+                <div class="enisa-hero-left">
+                    <span class="enisa-tag">FINANCIACIÓN ENISA PARA STARTUPS</span>
+                    <h1 class="enisa-hero-title">Consigue tu préstamo ENISA sin dolores de cabeza</h1>
+                    <p class="enisa-hero-description">Muchos fundadores lo intentan solos y se pierden entre papeles, ratios y plazos. El resultado: meses perdidos y la sensación de que el dinero nunca llega. En Nexen Capital, en alianza con Delvy, nos ocupamos de todo.</p>
+                    
+                    <div class="enisa-cta-buttons">
+                        <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-btn enisa-btn-primary">Agendar Consulta Gratuita</a>
+                        <a href="https://nexencapital.com/enisa/tipos-de-prestamos-enisa/" target="_blank" class="enisa-btn enisa-btn-secondary">Descubrir las líneas de ENISA</a>
+                    </div>
+
+                    <div class="enisa-stats">
+                        <div class="enisa-stat">
+                            <span class="enisa-stat-number">+20M€</span>
+                            <span class="enisa-stat-label">captados en financiación</span>
+                        </div>
+                        <div class="enisa-stat">
+                            <span class="enisa-stat-number">+12 años</span>
+                            <span class="enisa-stat-label">ofreciendo servicios</span>
+                        </div>
+                        <div class="enisa-stat">
+                            <span class="enisa-stat-number">90%</span>
+                            <span class="enisa-stat-label">tasa de éxito ENISA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="enisa-hero-right">
+                    <div class="enisa-hero-image-container">
+                        <img src="https://nexencapital.com/wp-content/uploads/2024/05/Delvy-Founders.png" 
+                             alt="Equipo Nexen Capital Delvy" 
+                             class="enisa-hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="enisa-section">
+        <div class="enisa-container">
+            <div class="enisa-section-header">
+                <span class="enisa-section-tag">STARTUPS QUE CONFÍAN EN NOSOTROS</span>
+                <h2 class="enisa-section-title">Han confiado en nuestros servicios financieros</h2>
+                <p class="enisa-section-description">Hemos ayudado a decenas de startups a conseguir financiación ENISA, desde empresas tecnológicas hasta proyectos innovadores en todos los sectores.</p>
+            </div>
+
+            <div class="enisa-startup-grid">
+                <div class="enisa-startup-card">
+                    <h3>TechFlow</h3>
+                    <p>ENISA Crecimiento</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>DataInnovate</h3>
+                    <p>ENISA Emprendedores</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>FinFlow</h3>
+                    <p>ENISA Jóvenes</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>GreenTech</h3>
+                    <p>ENISA AgroInnpulso</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>HealthAI</h3>
+                    <p>ENISA Crecimiento</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>EduSpace</h3>
+                    <p>ENISA Emprendedoras</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>MediaPro</h3>
+                    <p>ENISA Audiovisual</p>
+                </div>
+                <div class="enisa-startup-card">
+                    <h3>CyberShield</h3>
+                    <p>ENISA Crecimiento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENISA Lines Section -->
+    <section class="enisa-section">
+        <div class="enisa-container">
+            <div class="enisa-section-header">
+                <span class="enisa-section-tag">LÍNEAS DE FINANCIACIÓN</span>
+                <h2 class="enisa-section-title">Encuentra la línea ENISA perfecta para tu startup</h2>
+                <p class="enisa-section-description">Cada línea está diseñada para una etapa específica del crecimiento empresarial</p>
+            </div>
+
+            <div class="enisa-lines-grid">
+                <!-- Línea Jóvenes -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Línea Jóvenes Emprendedores</h3>
+                        <p class="enisa-card-subtitle">Para startups de reciente constitución creadas por jóvenes menores de 40 años</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">75.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">5 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+
+                <!-- Línea Emprendedores -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Línea Emprendedores</h3>
+                        <p class="enisa-card-subtitle">Apoya las primeras fases de pymes promovidas por emprendedores sin límite de edad</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">300.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">5 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+
+                <!-- Línea Crecimiento -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Línea Crecimiento</h3>
+                        <p class="enisa-card-subtitle">Para empresas que buscan expandir su negocio o mejorar su competitividad</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">1.500.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">9 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+
+                <!-- Línea Emprendedoras Digitales -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Emprendedoras Digitales</h3>
+                        <p class="enisa-card-subtitle">Dirigida a proyectos de emprendimiento digital femenino</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">1.500.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">9 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+
+                <!-- Línea AgroInnpulso -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Línea AgroInnpulso</h3>
+                        <p class="enisa-card-subtitle">Impulsa la transformación digital del sector agroalimentario</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">1.500.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">9 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+
+                <!-- Línea Audiovisual -->
+                <div class="enisa-card">
+                    <div>
+                        <h3>Audiovisual e ICC</h3>
+                        <p class="enisa-card-subtitle">Para el sector audiovisual, videojuegos e industrias culturales</p>
+                    </div>
+                    
+                    <div class="enisa-conditions">
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Mínimo</div>
+                            <div class="enisa-condition-value">25.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Importe Máximo</div>
+                            <div class="enisa-condition-value">1.500.000€</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Vencimiento</div>
+                            <div class="enisa-condition-value">9 años</div>
+                        </div>
+                        <div class="enisa-condition-item">
+                            <div class="enisa-condition-label">Carencia</div>
+                            <div class="enisa-condition-value">7 años</div>
+                        </div>
+                    </div>
+
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-card-cta">Conseguir financiación</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="enisa-section">
+        <div class="enisa-container">
+            <div class="enisa-section-header">
+                <span class="enisa-section-tag">CÓMO FUNCIONA EL PROCESO</span>
+                <h2 class="enisa-section-title">Simple, claro y sin sorpresas</h2>
+            </div>
+
+            <div class="enisa-process-grid">
+                <div class="enisa-process-card">
+                    <div class="enisa-process-number">1</div>
+                    <h3>Preparación</h3>
+                    <p>Analizamos tu proyecto y reunimos la información clave</p>
+                </div>
+
+                <div class="enisa-process-card">
+                    <div class="enisa-process-number">2</div>
+                    <h3>Solicitud</h3>
+                    <p>Presentamos la documentación completa a ENISA</p>
+                </div>
+
+                <div class="enisa-process-card">
+                    <div class="enisa-process-number">3</div>
+                    <h3>Evaluación</h3>
+                    <p>Los analistas revisan la parte técnica y financiera</p>
+                </div>
+
+                <div class="enisa-process-card">
+                    <div class="enisa-process-number">4</div>
+                    <h3>Concesión</h3>
+                    <p>Si la resolución es favorable, se formaliza el préstamo</p>
+                </div>
+
+                <div class="enisa-process-card">
+                    <div class="enisa-process-number">5</div>
+                    <h3>Seguimiento</h3>
+                    <p>Te acompañamos en el reporting y liquidación de intereses</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-btn enisa-btn-primary">Agendar Consulta Gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Webinar Section -->
+    <section class="enisa-section enisa-webinar-section">
+        <div class="enisa-container">
+            <div class="enisa-section-header">
+                <span class="enisa-section-tag">WEBINAR EXCLUSIVO</span>
+                <h2 class="enisa-section-title">Webinar: Cómo conseguir tu préstamo ENISA con Toni</h2>
+                <p class="enisa-section-description">Manager CFO en Delvy te explica paso a paso el proceso completo de solicitud ENISA</p>
+            </div>
+            
+            <div class="enisa-video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/VIDEO_ID_AQUI" 
+                    title="Webinar ENISA con Toni"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="enisa-section">
+        <div class="enisa-container">
+            <div class="enisa-section-header">
+                <span class="enisa-section-tag">PREGUNTAS FRECUENTES</span>
+                <h2 class="enisa-section-title">Resolvemos todas tus dudas sobre ENISA</h2>
+            </div>
+
+            <div class="enisa-faq-container">
+                <div class="enisa-faq-item">
+                    <button class="enisa-faq-question" onclick="toggleFAQ(this)">
+                        ¿Cuánto tarda realmente en llegar el dinero de ENISA?
+                    </button>
+                    <div class="enisa-faq-answer">
+                        El plazo depende mucho de si ya tienes tu ronda privada cerrada o no. Si cuentas con una ronda hecha antes de solicitar ENISA, el proceso suele durar entre 4 y 5 meses hasta que el dinero se ingresa en tu cuenta.
+                    </div>
+                </div>
+
+                <div class="enisa-faq-item">
+                    <button class="enisa-faq-question" onclick="toggleFAQ(this)">
+                        ¿Necesito haber cerrado una ronda privada antes de solicitar ENISA?
+                    </button>
+                    <div class="enisa-faq-answer">
+                        No siempre es obligatorio, pero sí muy recomendable. ENISA quiere ver que tu startup ya ha convencido a inversores privados y que hay capital comprometido en el proyecto.
+                    </div>
+                </div>
+
+                <div class="enisa-faq-item">
+                    <button class="enisa-faq-question" onclick="toggleFAQ(this)">
+                        ¿Qué importes puedo conseguir con ENISA?
+                    </button>
+                    <div class="enisa-faq-answer">
+                        Las cuantías dependen de la línea: Jóvenes Emprendedores hasta 75.000€, Emprendedores hasta 300.000€, y Crecimiento, AgroInnpulso, Emprendedoras Digitales y Audiovisuales hasta 1.500.000€.
+                    </div>
+                </div>
+
+                <div class="enisa-faq-item">
+                    <button class="enisa-faq-question" onclick="toggleFAQ(this)">
+                        ¿Por qué debería hacerlo con Nexen Capital y no por mi cuenta?
+                    </button>
+                    <div class="enisa-faq-answer">
+                        Hacerlo solo es posible, pero la tasa de éxito baja mucho. El proceso de ENISA es técnico y exige un nivel de detalle que puede hacerte perder meses. Nosotros ya hemos gestionado decenas de solicitudes con éxito.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="enisa-section">
+        <div class="enisa-container">
+            <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 30px; padding: 60px 40px; text-align: center;">
+                <h2 style="font-size: 2.2rem; margin-bottom: 20px; color: #ffffff;">¿Listo para conseguir tu préstamo ENISA?</h2>
+                <p style="color: #a8b2d1; font-size: 1.1rem; margin-bottom: 40px;">Agenda una consulta gratuita de 30 minutos donde evaluaremos tu elegibilidad</p>
+                
+                <div class="enisa-cta-buttons" style="justify-content: center;">
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="enisa-btn enisa-btn-primary">Agendar Consulta Gratuita</a>
+                    <a href="https://nexencapital.com/enisa/tipos-de-prestamos-enisa/" target="_blank" class="enisa-btn enisa-btn-secondary">Ver Líneas de Financiación</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script>
+function toggleFAQ(element) {
+    const answer = element.nextElementSibling;
+    const isActive = answer.classList.contains('active');
+    
+    // Cerrar todas las otras FAQs
+    document.querySelectorAll('.enisa-faq-answer').forEach(item => {
+        item.classList.remove('active');
+    });
+    
+    // Toggle de la FAQ actual
+    if (!isActive) {
+        answer.classList.add('active');
+    }
+}
+</script>
